@@ -6,10 +6,10 @@ A portable library of skills for AI agents. Each skill is a small folder with a 
 
 | Skill | What it does | Status |
 | --- | --- | --- |
-| [Skill Creator](skills/skill-creator/SKILL.md) | Turns one repeatable task into a portable skill. | Draft |
-| [Project Handoff](skills/project-handoff/SKILL.md) | Gives the next agent enough context to resume a project. | Draft |
+| [Skill Creator](skills/skill-creator/SKILL.md) | Turns one repeatable task into a portable skill. | Format checked |
+| [Project Handoff](skills/project-handoff/SKILL.md) | Gives the next agent enough context to resume a project. | Tested in Codex |
 
-Draft means the instructions are available for review, but independent agent testing is still pending.
+Project Handoff passed three fictional cases in a fresh Codex chat using only the skill text and supplied notes. Automatic skill discovery and other agents were not tested.
 
 ## Use a skill
 
