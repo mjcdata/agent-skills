@@ -8,6 +8,7 @@ A portable library of skills for AI agents. Each skill is a small folder with a 
 | --- | --- | --- |
 | [Skill Creator](skills/skill-creator/SKILL.md) | Turns one repeatable task into a portable skill. | Draft |
 | [Project Handoff](skills/project-handoff/SKILL.md) | Gives the next agent enough context to resume a project. | Draft |
+| [Job Application](skills/job-application/SKILL.md) | Preflights, prepares, submits with approval, and verifies receipt of a selected application. | Draft |
 
 Draft means the instructions are available for review, but independent agent testing is still pending.
 
