@@ -45,6 +45,7 @@ Reuse confirmed information. If the profile or template is unavailable, request 
 - Check for employer evidence of receipt, such as an application-received confirmation page, confirmation email, or candidate-portal submitted record. Nonnavigating submit controls or uploaded documents are not proof of receipt.
 - If the outcome is uncertain, record **submission attempted, receipt unverified**, check the current status without resubmitting, and explain the blocker. If the form cannot be submitted, preserve what was prepared and give the applicant a concrete continuation step.
 - Update the private tracker with employer, role, official link, date, status, exact submitted material versions, confirmation evidence, last contact, next action, and appropriate follow-up date. Never record a submission as confirmed without evidence. No unapproved recruiter messages.
+- If the applicant maintains a private memory/lessons file, update it after submission with process lessons: what worked, what the applicant corrected, and any blockers hit.
 - Tell the applicant the verified outcome and any remaining action. Do not promise that the employer will respond.
 
 ## Check the result
