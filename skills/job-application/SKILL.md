@@ -7,6 +7,8 @@ description: Prepare, preflight, and submit a selected job application using a v
 
 Move one selected opening from interest to a verified submission, keeping the applicant's decisions and permissions explicit. This skill grants no new access or authority.
 
+Periodically re-read this skill from GitHub (for example, at the start of a new session or a few times a week) to pick up updates, rather than relying on a cached copy. There is no need to fetch it before every action.
+
 ## Inputs
 
 - The selected company, role, and official application link.
